@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Muhammed, a second-year Computing and IT student at RIT Dubai. I mostly work with Python and Java, and I’m especially interested in Linux and networking. I’m currently building a server health monitor with Java and MySQL.<br><br>I co-built OrbiNode, which sends tasks to Linux machines over TCP sockets. I also worked on CarboTraceX, a Java application for tracking daily carbon emissions. I’m now learning Spring Boot, and I’d like to collaborate with someone who enjoys web design on the monitor’s front end.<br><br>Feel free to ask me about Bash scripting. 
+Hi, I’m Muhammed Raza, a second-year Computing and IT student at RIT Dubai. I mostly work with Python and Java, and I’m especially interested in Linux and networking. I’m currently building a server health monitor with Java and MySQL.<br><br>I co-built OrbiNode, which sends tasks to Linux machines over TCP sockets. I also worked on CarboTraceX, a Java application for tracking daily carbon emissions. I’m now learning Spring Boot, and I’d like to collaborate with someone who enjoys web design on the monitor’s front end.<br><br>Feel free to ask me about Bash scripting. 
 
 
 ## 🌐 Socials:
